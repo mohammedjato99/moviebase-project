@@ -1,0 +1,14 @@
+import Link from 'next/link';
+export default function Home() {
+  return (
+    <div className="hero">
+      <h1 className="hero-title">Welcome to 🎬 MovieBase</h1>
+      <p className="hero-subtitle">
+        Discover the most popular movies right now — updated daily.
+      </p>
+      <Link href="/movies" className="hero-btn">
+        Browse Movies →
+      </Link>
+    </div>
+  );
+}
